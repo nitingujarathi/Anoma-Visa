@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anoma Card Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page page1" id="formPage">
+    <div class="form-container">
+      <h1 class="title">Anoma Community Card</h1>
+      <form id="userForm">
+        <input type="text" id="username" placeholder="Enter X (Twitter) Username" required />
+        
+        <input type="text" id="pointsInput" placeholder="Enter Testnet Points" required />
+        <input type="text" id="rankInput" placeholder="Enter Testnet Rank" required />
+
+        <button type="submit" id="generateBtn">Generate Visa</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="page page2" id="cardPage" style="display: none;">
+    <div class="congrats">Congratulations, your card is ready</div>
+
+
+    <div class="card">
+      <div class="card-header">
+        <img src="anoma/anoma.jpg" class="logo" alt="Anoma Logo" />
+      </div>
+      <div class="card-info">
+        <div class="card-username" id="cardUsernameTop"></div>
+
+        <div class="chip-container">
+  <img src="chip.png" alt="Chip" class="chip" />
+</div>
+
+
+        <span class="anoma-visa-text">ANOMA VISA</span>
+       
+        <div class="stats">
+  <div class="label">Testnet Points</div>
+  <div id="points">1234</div>
+  <div class="label">Testnet Rank</div>
+  <div id="rank">#42</div>
+</div>
+
+      </div>
+    </div>
+    <p class="footer">Made by <a href="https://x.com/Barrel_9x" target="_blank">barrel</a></p>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
