@@ -170,8 +170,8 @@ form input {
 
 .username-tag {
   position: absolute;
-  top: 20px;      /* Adjust up/down */
-  right: 20px;    /* Adjust left/right */
+  top: 20px; 
+  right: 20px;
   font-size: 14px;
   font-weight: 500;
   color: #ffffff;
@@ -181,7 +181,7 @@ form input {
 .card-username {
   position: absolute;
   top: 15px;
-  left: 20px;  /* Or use left: 20px; for left side */
+  left: 20px;
   text-align: right;
   color: #fff;
   font-size: 20px;
@@ -239,16 +239,16 @@ form input {
 .card .stats {
   position: absolute;
   bottom: 20px;
-  left: 20px; /* Or use right: 20px; to move it right */
+  left: 20px;
   color: rgba(255, 255, 255, 0.9);
-  font-size: 18px; /* adjust size */
+  font-size: 18px;
   line-height: 1.6;
 }
 
 .card .stats .label {
   font-size: 14px;
   font-weight: 600;
-  color: #fffffd; /* Gold labels */
+  color: #fffffd;
   margin-bottom: 4px;
 }
 
@@ -265,7 +265,7 @@ form input {
   right: 340px;
   font-size: 22px;
   font-weight: bold;
-  color: #ffd700; /* Premium gold color */
+  color: #ffd700;
   font-family: 'Poppins', sans-serif;
   letter-spacing: 0.4px;
 }
